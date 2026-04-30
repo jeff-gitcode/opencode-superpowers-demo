@@ -41,6 +41,7 @@
 - [ ] 5.6 Return HTTP 404 with `ErrorResponse` when city is not found
 - [ ] 5.7 Return HTTP 200 with `WeatherForecastResponse` on success
 - [ ] 5.8 Add XML doc comments for Swagger descriptions on the action method
+- [ ] 5.9 Add `[ProducesResponseType(StatusCodes.Status200OK, Type = typeof(WeatherForecastResponse))]`, `[ProducesResponseType(StatusCodes.Status400BadRequest, Type = typeof(ErrorResponse))]`, and `[ProducesResponseType(StatusCodes.Status404NotFound, Type = typeof(ErrorResponse))]` attributes to the `GET /weather/forecast` action
 
 ## 6. Optional: Live Weather Integration
 
