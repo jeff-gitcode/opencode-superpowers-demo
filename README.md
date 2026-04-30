@@ -46,6 +46,60 @@ openspec/
   skills/    # OpenSpec skill files loaded by OpenCode
 ```
 
+## What Was Built
+
+### Simple Weather API
+
+A complete ASP.NET Core 8 REST API built end-to-end using OpenSpec + Superpowers workflows.
+
+**Endpoints:**
+
+| Method | Path | Description |
+|---|---|---|
+| `GET` | `/weather/current` | Current conditions for a city or coordinates |
+| `GET` | `/weather/forecast` | Multi-day forecast (1–14 days, default 7) |
+
+**Query parameters (both endpoints):**
+
+| Parameter | Type | Notes |
+|---|---|---|
+| `city` | string | e.g. `London`, `Tokyo` |
+| `lat` + `lon` | double | Required together; mutually exclusive with `city` |
+| `days` | int | Forecast only; 1–14, defaults to 7 |
+
+**Running the API:**
+
+```bash
+export PATH="$HOME/.dotnet:$PATH"
+dotnet run --project WeatherApi
+# Swagger UI available at http://localhost:5000/swagger
+```
+
+**Live data (optional):**
+
+By default the API returns mock data. To switch to real Open-Meteo data (no API key required), set in `WeatherApi/appsettings.json`:
+
+```json
+"Weather": {
+  "UseLiveData": true
+}
+```
+
+**Supported cities (mock + live):** London, Paris, Tokyo, New York, Sydney
+
+**Project layout:**
+
+```
+WeatherApi/
+  Controllers/WeatherController.cs   # GET /weather/current + /weather/forecast
+  Models/                            # Response model classes
+  Services/IWeatherService.cs        # Service abstraction
+  Services/MockWeatherService.cs     # Static/random mock data
+  Services/OpenMeteoWeatherService.cs # Live Open-Meteo integration
+  Program.cs                         # DI, camelCase JSON, Swagger
+openspec/changes/simple-weather-api/ # Proposal, design, specs, tasks
+```
+
 ## Getting Started
 
 ### Propose a change
