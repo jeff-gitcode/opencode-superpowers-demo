@@ -45,10 +45,10 @@
 
 ## 6. Optional: Live Weather Integration
 
-- [ ] 6.1 Implement `OpenMeteoWeatherService` that calls Open-Meteo HTTP API for real data
-- [ ] 6.2 Register `HttpClient` for `OpenMeteoWeatherService` in `Program.cs`
-- [ ] 6.3 Add `appsettings.json` flag (`WeatherService:UseLive: true/false`) to switch between mock and live service
-- [ ] 6.4 Update `Program.cs` to conditionally register live vs. mock service based on config flag
+- [x] 6.1 Implement `OpenMeteoWeatherService` that calls Open-Meteo HTTP API for real data
+- [x] 6.2 Register `HttpClient` for `OpenMeteoWeatherService` in `Program.cs`
+- [x] 6.3 Add `appsettings.json` flag (`WeatherService:UseLive: true/false`) to switch between mock and live service
+- [x] 6.4 Update `Program.cs` to conditionally register live vs. mock service based on config flag
 
 ## 7. Verification
 
