@@ -8,10 +8,10 @@
 
 ## 2. Data Models
 
-- [ ] 2.1 Create `CurrentWeatherResponse` model with fields: `city`, `temperature`, `feelsLike`, `condition`, `humidity`, `windSpeedKph`, `retrievedAt`, `latitude`, `longitude`
-- [ ] 2.2 Create `ForecastDayResponse` model with fields: `date`, `condition`, `highTempC`, `lowTempC`, `precipitationMm`, `windSpeedKph`
-- [ ] 2.3 Create `WeatherForecastResponse` model with fields: `city`, `latitude`, `longitude`, `days` (array of `ForecastDayResponse`)
-- [ ] 2.4 Create `ErrorResponse` model with a `message` field for standardized error responses
+- [x] 2.1 Create `CurrentWeatherResponse` model with fields: `city`, `temperature`, `feelsLike`, `condition`, `humidity`, `windSpeedKph`, `retrievedAt`, `latitude`, `longitude`
+- [x] 2.2 Create `ForecastDayResponse` model with fields: `date`, `condition`, `highTempC`, `lowTempC`, `precipitationMm`, `windSpeedKph`
+- [x] 2.3 Create `WeatherForecastResponse` model with fields: `city`, `latitude`, `longitude`, `days` (array of `ForecastDayResponse`)
+- [x] 2.4 Create `ErrorResponse` model with a `message` field for standardized error responses
 
 ## 3. Service Abstraction
 
