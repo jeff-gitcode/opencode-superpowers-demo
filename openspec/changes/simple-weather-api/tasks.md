@@ -37,9 +37,10 @@
 - [ ] 5.2 Default `days` parameter to 7 when not provided
 - [ ] 5.3 Return HTTP 400 when `days` is less than 1 or greater than 14
 - [ ] 5.4 Return HTTP 400 when neither `city` nor both `lat`+`lon` are provided
-- [ ] 5.5 Return HTTP 404 with `ErrorResponse` when city is not found
-- [ ] 5.6 Return HTTP 200 with `WeatherForecastResponse` on success
-- [ ] 5.7 Add XML doc comments for Swagger descriptions on the action method
+- [ ] 5.5 Return HTTP 400 when only one of `lat`/`lon` is provided on `GET /weather/forecast`
+- [ ] 5.6 Return HTTP 404 with `ErrorResponse` when city is not found
+- [ ] 5.7 Return HTTP 200 with `WeatherForecastResponse` on success
+- [ ] 5.8 Add XML doc comments for Swagger descriptions on the action method
 
 ## 6. Optional: Live Weather Integration
 
