@@ -22,26 +22,26 @@
 
 ## 4. Current Weather Endpoint
 
-- [ ] 4.1 Create `WeatherController` with route `[Route("weather")]`
-- [ ] 4.2 Implement `GET /weather/current` action accepting `city`, `lat`, and `lon` query parameters
-- [ ] 4.3 Return HTTP 400 when neither `city` nor both `lat`+`lon` are provided
-- [ ] 4.4 Return HTTP 400 when only one of `lat`/`lon` is provided
-- [ ] 4.5 Return HTTP 404 with `ErrorResponse` when city is not found
-- [ ] 4.6 Return HTTP 200 with `CurrentWeatherResponse` on success
-- [ ] 4.7 Add XML doc comments for Swagger descriptions on the action method
-- [ ] 4.8 Add `[ProducesResponseType(StatusCodes.Status200OK, Type = typeof(CurrentWeatherResponse))]`, `[ProducesResponseType(StatusCodes.Status400BadRequest, Type = typeof(ErrorResponse))]`, and `[ProducesResponseType(StatusCodes.Status404NotFound, Type = typeof(ErrorResponse))]` attributes to the `GET /weather/current` action
+- [x] 4.1 Create `WeatherController` with route `[Route("weather")]`
+- [x] 4.2 Implement `GET /weather/current` action accepting `city`, `lat`, and `lon` query parameters
+- [x] 4.3 Return HTTP 400 when neither `city` nor both `lat`+`lon` are provided
+- [x] 4.4 Return HTTP 400 when only one of `lat`/`lon` is provided
+- [x] 4.5 Return HTTP 404 with `ErrorResponse` when city is not found
+- [x] 4.6 Return HTTP 200 with `CurrentWeatherResponse` on success
+- [x] 4.7 Add XML doc comments for Swagger descriptions on the action method
+- [x] 4.8 Add `[ProducesResponseType(StatusCodes.Status200OK, Type = typeof(CurrentWeatherResponse))]`, `[ProducesResponseType(StatusCodes.Status400BadRequest, Type = typeof(ErrorResponse))]`, and `[ProducesResponseType(StatusCodes.Status404NotFound, Type = typeof(ErrorResponse))]` attributes to the `GET /weather/current` action
 
 ## 5. Forecast Endpoint
 
-- [ ] 5.1 Implement `GET /weather/forecast` action accepting `city`, `lat`, `lon`, and `days` query parameters
-- [ ] 5.2 Default `days` parameter to 7 when not provided
-- [ ] 5.3 Return HTTP 400 when `days` is less than 1 or greater than 14
-- [ ] 5.4 Return HTTP 400 when neither `city` nor both `lat`+`lon` are provided
-- [ ] 5.5 Return HTTP 400 when only one of `lat`/`lon` is provided on `GET /weather/forecast`
-- [ ] 5.6 Return HTTP 404 with `ErrorResponse` when city is not found
-- [ ] 5.7 Return HTTP 200 with `WeatherForecastResponse` on success
-- [ ] 5.8 Add XML doc comments for Swagger descriptions on the action method
-- [ ] 5.9 Add `[ProducesResponseType(StatusCodes.Status200OK, Type = typeof(WeatherForecastResponse))]`, `[ProducesResponseType(StatusCodes.Status400BadRequest, Type = typeof(ErrorResponse))]`, and `[ProducesResponseType(StatusCodes.Status404NotFound, Type = typeof(ErrorResponse))]` attributes to the `GET /weather/forecast` action
+- [x] 5.1 Implement `GET /weather/forecast` action accepting `city`, `lat`, `lon`, and `days` query parameters
+- [x] 5.2 Default `days` parameter to 7 when not provided
+- [x] 5.3 Return HTTP 400 when `days` is less than 1 or greater than 14
+- [x] 5.4 Return HTTP 400 when neither `city` nor both `lat`+`lon` are provided
+- [x] 5.5 Return HTTP 400 when only one of `lat`/`lon` is provided on `GET /weather/forecast`
+- [x] 5.6 Return HTTP 404 with `ErrorResponse` when city is not found
+- [x] 5.7 Return HTTP 200 with `WeatherForecastResponse` on success
+- [x] 5.8 Add XML doc comments for Swagger descriptions on the action method
+- [x] 5.9 Add `[ProducesResponseType(StatusCodes.Status200OK, Type = typeof(WeatherForecastResponse))]`, `[ProducesResponseType(StatusCodes.Status400BadRequest, Type = typeof(ErrorResponse))]`, and `[ProducesResponseType(StatusCodes.Status404NotFound, Type = typeof(ErrorResponse))]` attributes to the `GET /weather/forecast` action
 
 ## 6. Optional: Live Weather Integration
 
