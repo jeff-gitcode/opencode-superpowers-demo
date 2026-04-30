@@ -15,7 +15,7 @@
 
 ## 3. Service Abstraction
 
-- [ ] 3.1 Define `IWeatherService` interface with methods: `GetCurrentAsync(string? city, double? lat, double? lon)` and `GetForecastAsync(string? city, double? lat, double? lon, int days)`
+- [ ] 3.1 Define `IWeatherService` interface with methods `GetCurrentAsync(string? city, double? lat, double? lon)` and `GetForecastAsync(string? city, double? lat, double? lon, int days)`; both methods return `null` (not an exception) when the requested city or coordinates are not found
 - [ ] 3.2 Implement `MockWeatherService` returning static/random data for a predefined set of cities and coordinate ranges
 - [ ] 3.3 Add city-to-coordinate lookup table in `MockWeatherService` (at minimum: London, Paris, Tokyo, New York, Sydney)
 - [ ] 3.4 Register `IWeatherService` with `MockWeatherService` in `Program.cs` DI container
