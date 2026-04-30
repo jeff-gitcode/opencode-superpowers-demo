@@ -52,11 +52,11 @@
 
 ## 7. Verification
 
-- [ ] 7.1 Run `dotnet build` inside the `WeatherApi/` project directory and confirm zero errors before proceeding with manual tests
-- [ ] 7.2 Run the app and verify Swagger UI loads at `https://localhost:<port>/swagger`
-- [ ] 7.3 Test `GET /weather/current?city=London` returns 200 with correct shape
-- [ ] 7.4 Test `GET /weather/current?lat=48.85&lon=2.35` returns 200 with correct shape
-- [ ] 7.5 Test `GET /weather/current` (no params) returns 400
-- [ ] 7.6 Test `GET /weather/forecast?city=Tokyo&days=3` returns 200 with exactly 3 days
-- [ ] 7.7 Test `GET /weather/forecast?city=Tokyo&days=0` returns 400
-- [ ] 7.8 Test `GET /weather/current?city=UnknownCity` returns 404
+- [x] 7.1 Run `dotnet build` inside the `WeatherApi/` project directory and confirm zero errors before proceeding with manual tests
+- [x] 7.2 Run the app and verify Swagger UI loads at `https://localhost:<port>/swagger`
+- [x] 7.3 Test `GET /weather/current?city=London` returns 200 with correct shape
+- [x] 7.4 Test `GET /weather/current?lat=48.85&lon=2.35` returns 200 with correct shape
+- [x] 7.5 Test `GET /weather/current` (no params) returns 400
+- [x] 7.6 Test `GET /weather/forecast?city=Tokyo&days=3` returns 200 with exactly 3 days
+- [x] 7.7 Test `GET /weather/forecast?city=Tokyo&days=0` returns 400
+- [x] 7.8 Test `GET /weather/current?city=UnknownCity` returns 404
